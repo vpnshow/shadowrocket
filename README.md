@@ -4,10 +4,29 @@
 
 [查看 Eoht 原文](https://eoht.net/serve/antiwall/shadowrocket)
 
-Shadowrocket（小火箭）是适用于 iOS 与 iPadOS 的代理客户端，支持机场订阅、节点测速和规则分流。本文从 App Store 获取方式开始，逐步说明订阅地址导入、节点启用和全局路由配置。
+Shadowrocket（小火箭）是适用于 iOS 与 iPadOS 的代理客户端，支持机场订阅、节点测速和规则分流。下面说明如何获取节点订阅、下载客户端、启用代理和配置全局路由。
 
-**支持协议包括**：\
-SS、SSR、VMess（V2Ray）、VLESS（Xray）、Trojan、Hysteria、TUIC、Snell、Brook、HTTP(S)、SOCKS5 等。
+<a name="shadowrocket-get-subscription-url"></a>
+
+## 获取订阅地址
+
+Shadowrocket 的节点订阅地址由机场服务商提供。登录机场用户中心，复制 **Shadowrocket（小火箭）兼容的订阅链接**，然后在客户端[通过订阅 URL 添加节点](#shadowrocket-add-nodes-from-url)。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
+
+<a name="shadowrocket-download"></a>
+
+## Shadowrocket 客户端下载
+
+<img src="https://i.eoht.net/logo/Shadowrocket.webp" alt="" width="28"> [**Shadowrocket**](https://apps.apple.com/us/app/shadowrocket/id932747118)
+
+Shadowrocket（小火箭），iOS 平台经典代理工具，稳定耐用，支持多种主流协议。
+
+**支持协议包括**：SS、SSR、VMess（V2Ray）、VLESS（Xray）、Trojan、Hysteria、TUIC、Snell、Brook、HTTP(S)、SOCKS5 等。
 
 | 核对项 | 说明 |
 | --- | --- |
@@ -17,14 +36,6 @@ SS、SSR、VMess（V2Ray）、VLESS（Xray）、Trojan、Hysteria、TUIC、Snell
 | 权限 | 首次连接允许添加 VPN 配置；基础代理无需安装解密证书 |
 
 先添加订阅并更新节点、选中节点，再打开连接并验证请求。功能与系统要求以 [开发者 App Store 页面](https://apps.apple.com/us/app/shadowrocket/id932747118)为准。
-
-<a name="shadowrocket-download"></a>
-
-## Shadowrocket 客户端下载
-
-<img src="https://i.eoht.net/logo/Shadowrocket.webp" alt="" width="28"> [**Shadowrocket**](https://apps.apple.com/us/app/shadowrocket/id932747118)
-
-Shadowrocket（小火箭），iOS 平台经典代理工具，稳定耐用，支持多种主流协议。
 
 <a name="shadowrocket-download-notes"></a>
 
@@ -42,17 +53,6 @@ Shadowrocket（小火箭），iOS 平台经典代理工具，稳定耐用，支�
 <a name="shadowrocket-subscription-setup"></a>
 
 ## Shadowrocket 节点订阅地址导入
-
-<a name="shadowrocket-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场后台，复制 **订阅链接**。\
-⚠️ 建议关闭浏览器自动翻译，避免订阅地址被破坏。
 
 <a name="shadowrocket-add-nodes-from-url"></a>
 
